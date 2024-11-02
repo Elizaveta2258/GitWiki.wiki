@@ -33,4 +33,5 @@
 Возвращает:
 
 • (double): Радиус круга.
-![](https://cs14.pikabu.ru/post_img/big/2023/04/20/3/1681956381171584576.jpg)
+
+![](https://freeprograms.me/uploads/posts/2014-04/1398789233_java.png)
