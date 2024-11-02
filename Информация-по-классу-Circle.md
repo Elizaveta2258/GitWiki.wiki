@@ -52,12 +52,6 @@
 
 public class Main { public static void main(String[] args) { Circle circle = new Circle(5); System.out.println("Radius: " + circle.getRadius()); System.out.println("Area: " + circle.area()); System.out.println("Perimeter: " + circle.perimeter()); } }
 
-▎Вывод программы
-
-При запуске программы с указанным кодом, вывод будет следующим:
-
-Radius: 5.0 Area: 78.53981633974483 Perimeter: 31.41592653589793
-
 ▎Лицензия
 
 Этот проект является открытым и доступен для использования и модификации. Пожалуйста, указывайте авторство при использовании кода.
