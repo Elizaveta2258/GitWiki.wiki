@@ -43,21 +43,3 @@
 Возвращает:
 
 • (double): Радиус круга.
-
-▎Пример использования
-
-▎Главный класс
-
-Для тестирования класса Circle используется главный класс Main, который содержит метод main.
-
-public class Main { public static void main(String[] args) { Circle circle = new Circle(5); System.out.println("Radius: " + circle.getRadius()); System.out.println("Area: " + circle.area()); System.out.println("Perimeter: " + circle.perimeter()); } }
-
-▎Лицензия
-
-Этот проект является открытым и доступен для использования и модификации. Пожалуйста, указывайте авторство при использовании кода.
-
-▎Контакты
-
-Если у вас есть вопросы или предложения по улучшению проекта, вы можете связаться с автором:
-
-• Имя: Елизавета Воронова
